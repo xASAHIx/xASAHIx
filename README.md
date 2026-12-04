@@ -9,8 +9,8 @@
 
 <br/><br/>
 
-![Android](https://img.shields.io/badge/Android-1A1B26?style=for-the-badge&logo=android&logoColor=00F0FF)
 ![Music](https://img.shields.io/badge/Music-1A1B26?style=for-the-badge&logo=spotify&logoColor=00F0FF)
+![Android](https://img.shields.io/badge/Android-1A1B26?style=for-the-badge&logo=android&logoColor=00F0FF)
 ![Open Source](https://img.shields.io/badge/Open_Source-1A1B26?style=for-the-badge&logo=opensourceinitiative&logoColor=00F0FF)
 
 </div>
